@@ -20,7 +20,7 @@ The demo works without an account. Everyone can see the shared list, so use a sa
 
 - **User experience** — A responsive Vue dashboard shows what’s left today and how habits change over 53 weeks.
 - **Data model** — A Java API stores check-ins in PostgreSQL. Checking off the same habit twice on one day still counts once.
-- **Testing** — GitHub Actions checks date boundaries, streak calculations and account isolation on every push and pull request.
+- **Testing & Quality** — 50 automated tests across frontend, backend and end-to-end workflows. Achieved 95.74% backend and 81.94% frontend line coverage using JaCoCo and                             Vitest, with automated testing through GitHub Actions.
 
 ## Teaching & collaboration
 
