@@ -12,7 +12,9 @@ What if your goal is to exercise three times a week? Missing Tuesday shouldn’t
 
 <a href="https://habithero-frontend.onrender.com/"><img src="https://raw.githubusercontent.com/MahmoudAboAyyash/HabitHero-Frontend/main/docs/walkthrough.gif" width="720" alt="HabitHero walkthrough showing how to set a weekly walking goal and check off a walk"></a>
 
-*German interface · Sample data shown above · No account needed to try the public demo*
+*German interface · Sample data shown above · [30-second guide in English](https://github.com/MahmoudAboAyyash/HabitHero-Frontend#try-it-in-30-seconds) · [Screenshots](https://github.com/MahmoudAboAyyash/HabitHero-Frontend#screenshots)*
+
+The demo works without an account. Everyone can see the shared list, so use a sample habit like “Walk after lunch”.
 
 ### Behind the app
 
