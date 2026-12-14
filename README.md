@@ -1,22 +1,27 @@
-Hey there! 👋
+# Hi, I’m Mahmoud Abo Ayyash 👋
 
-I'm Mahmoud Abo Ayyash, a Business Informatics student based in Germany.
+I study **Business Informatics at HTW Berlin** and tutor first-year students in Java. I like figuring out how people work, then building software that makes a recurring task a little easier.
 
-I build software as part of my studies and in my free time — mostly with Java and SQL.  
-If something gets tricky, I let AI help me figure it out 🤖
+**Looking for a 15-week internship starting in March 2027** in digital transformation, technology consulting or business development. [Connect on LinkedIn ↗](https://www.linkedin.com/in/mahmoud-abo-ayyash2027/)
 
-Right now, I'm focused on:
-- University projects
-- Java applications
-- Database design & SQL queries
-- Improving my overall coding skills
+## HabitHero · A full-stack habit tracker
 
-My current tech stack includes:
-- Java, SQL
-- MySQL
-- Git & GitHub
-- Visual Studio Code
+What if your goal is to exercise three times a week? Missing Tuesday shouldn’t break your streak. I built HabitHero around weekly goals so you can choose which days count.
 
-I'm still learning, experimenting, and building step by step 🚀
+[**Try the live demo ↗**](https://habithero-frontend.onrender.com/) **·** [Vue frontend](https://github.com/MahmoudAboAyyash/HabitHero-Frontend) **·** [Spring Boot API](https://github.com/MahmoudAboAyyash/HabitHero-Backend)
 
-If you want to connect, feel free to check out my LinkedIn or Instagram.
+<a href="https://habithero-frontend.onrender.com/"><img src="https://raw.githubusercontent.com/MahmoudAboAyyash/HabitHero-Frontend/main/docs/walkthrough.gif" width="720" alt="HabitHero walkthrough showing how to set a weekly walking goal and check off a walk"></a>
+
+*German interface · Sample data shown above · No account needed to try the public demo*
+
+### Behind the app
+
+- **User experience** — A responsive Vue dashboard shows what’s left today and how habits change over 53 weeks.
+- **Data model** — A Java API stores check-ins in PostgreSQL. Checking off the same habit twice on one day still counts once.
+- **Testing** — GitHub Actions checks date boundaries, streak calculations and account isolation on every push and pull request.
+
+## Teaching & collaboration
+
+In my programming tutorials, I help students work through Java exercises and explain their solutions. One exercise I like is modelling students and degree programmes, then deciding which responsibilities belong in each class.
+
+I’m based in Berlin and speak **German, Arabic and English**.
